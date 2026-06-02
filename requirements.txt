@@ -1,0 +1,3 @@
+libdyson-neon>=1.4.0
+rumps>=0.4.0
+zeroconf>=0.131.0

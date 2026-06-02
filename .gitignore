@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local credentials (also stored outside the repo in ~/.dyson-menubar/)
+config.json
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
